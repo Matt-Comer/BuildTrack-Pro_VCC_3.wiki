@@ -1,18 +1,15 @@
 # BuildTrack Pro – VCC Assignment 3
 
 ## Table of Contents
-- Detailed Description
-- Installation
-- Usage
-- Contributing
-- Credits
-
+- [[Description]]
+- [[Installation]]
+- [[Usage]]
+- [[Contributing]]
+- [[Credits]]
 ---
 
 ## Detailed Description
 BuildTrack Pro is a construction material and cost tracking system designed to help contractors manage project expenses efficiently. This project demonstrates version control workflows including branching, merging, and collaboration practices for VCC Assignment 3 at triOS College.
-
----
 
 ## Installation
 1. Clone the repository using GitHub Desktop.
