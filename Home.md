@@ -6,6 +6,7 @@
 - [[Usage]]
 - [[Contributing]]
 - [[Credits]]
+- [[License]]
 ---
 
 ## Detailed Description
